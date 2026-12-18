@@ -1,0 +1,480 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Nitro.GYM | القوة والطاقة</title>
+
+  <link rel="stylesheet" href="joj.css">
+</head>
+
+<body>
+
+  <!-- الهيدر وشريط التنقل -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <a href="#home" class="logo" data-page="home">
+        Nitro.<span>GYM</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">
+        ☰
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="#home" class="nav-link active" data-page="home">الرئيسية</a></li>
+          <li><a href="#about" class="nav-link" data-page="about">عن النادي</a></li>
+          <li><a href="#contact" class="nav-link" data-page="contact">تواصل معنا</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <!-- المحتوى الرئيسي -->
+  <main>
+
+    <!-- الصفحة الرئيسية -->
+    <section id="home" class="page-section active">
+
+      <!-- الواجهة الرئيسية -->
+      <div class="hero">
+        <div class="hero-overlay">
+
+          <div class="container hero-content">
+
+            <h1>أطلق طاقتك الكامنة في <span>Nitro.GYM</span></h1>
+
+            <p>
+              أحدث أجهزة اللياقة البدنية، مدربون محترفون،
+              وبيئة نظيفة واحترافية صُممت لتحقيق أهدافك بسرعة وأمان.
+            </p>
+
+            <a href="#plans" class="btn btn-primary">
+              تعرّف على الاشتراكات
+            </a>
+
+          </div>
+
+        </div>
+      </div>
+
+
+      <!-- قسم المميزات -->
+      <div class="container section-block">
+
+        <h2 class="section-title">لماذا تختار Nitro.GYM؟</h2>
+
+        <div class="grid-3">
+
+          <article class="card">
+            <h3>أجهزة حديثة ومعتمدة</h3>
+            <p>
+              صالات مجهزة بأحدث أجهزة الكارديو والمقاومة والأوزان الحرة
+              لضمان تمرين آمن وفعّال لجميع المستويات.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>بيئة نظيفة ومكيفة</h3>
+            <p>
+              تعقيم مستمر للأجهزة، تهوية ممتازة، وخزائن آمنة
+              وغرف تبديل ملابس نظيفة ومريحة على مدار اليوم.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>برامج تدريب مخصصة</h3>
+            <p>
+              خطط تمرين وتغذية مصممة خصيصاً حسب هدفك
+              سواء كنت تسعى لبناء العضلات أو حرق الدهون.
+            </p>
+          </article>
+
+        </div>
+      </div>
+
+
+      <!-- قسم الاشتراكات -->
+      <div id="plans" class="alt-bg section-block">
+
+        <div class="container">
+
+          <h2 class="section-title">أنواع الاشتراكات</h2>
+
+          <div class="grid-3">
+
+            <!-- الباقة الأساسية -->
+            <article class="card price-card">
+
+              <h3>الباقة الأساسية</h3>
+
+              <p class="price">
+                40,000 د.ع <span>/ شهرياً</span>
+              </p>
+
+              <ul class="feature-list">
+                <li>دخول يومي لصالة الحديد والكارديو</li>
+                <li>استخدام الخزائن وغرف التبديل</li>
+                <li>توجيه أولي للأجهزة</li>
+              </ul>
+
+              <button class="btn btn-outline subscribe-btn"
+                data-plan="الباقة الأساسية"
+                data-price="40,000 د.ع">
+                اشترك الآن
+              </button>
+
+            </article>
+
+
+            <!-- باقة المحترفين -->
+            <article class="card price-card featured">
+
+              <span class="badge">الأكثر طلباً</span>
+
+              <h3>باقة المحترفين</h3>
+
+              <p class="price">
+                65,000 د.ع <span>/ شهرياً</span>
+              </p>
+
+              <ul class="feature-list">
+                <li>كل مميزات الباقة الأساسية</li>
+                <li>جدول تمرين وتغذية مخصص</li>
+                <li>متابعة أسبوعية مع المساعدين</li>
+              </ul>
+
+              <button class="btn btn-primary subscribe-btn"
+                data-plan="باقة المحترفين"
+                data-price="65,000 د.ع">
+                اشترك الآن
+              </button>
+
+            </article>
+
+
+            <!-- باقة VIP -->
+            <article class="card price-card">
+
+              <h3>باقة VIP</h3>
+
+              <p class="price">
+                120,000 د.ع <span>/ شهرياً</span>
+              </p>
+
+              <ul class="feature-list">
+                <li>مدرب خاص طوال فترة التمرين</li>
+                <li>تقييم شامل للكتلة العضلية كل شهر</li>
+                <li>أولوية في الحصص والتوجيه الفردي</li>
+              </ul>
+
+              <button class="btn btn-outline subscribe-btn"
+                data-plan="باقة VIP"
+                data-price="120,000 د.ع">
+                اشترك الآن
+              </button>
+
+            </article>
+
+          </div>
+        </div>
+      </div>
+
+
+      <!-- قسم الأجهزة الرياضية -->
+      <div class="container section-block">
+
+        <h2 class="section-title">أحدث الأجهزة الرياضية</h2>
+
+        <div class="grid-3">
+
+          <article class="card media-card">
+
+            <img
+              src="https://advancedexercise.com/images/uploads/top_banners/products_cardio-equipment_top_banner_552501857.jpg"
+              alt="أجهزة الكارديو">
+
+            <div class="media-body">
+              <h3>أجهزة الكارديو الذكية</h3>
+              <p>
+                أجهزة جري ودراجات ثابتة وإليبتكال بشاشات لمس
+                لقياس نبضات القلب والسعرات الحرارية.
+              </p>
+            </div>
+
+          </article>
+
+
+          <article class="card media-card">
+
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa-W6A1-oJXI7q8PRNjUvkc7s6DE2ZoK_Y3BvZrZInIWPSE2R6kyzlXQ&s=10"
+              alt="أجهزة المقاومة">
+
+            <div class="media-body">
+              <h3>أجهزة المقاومة والحديد</h3>
+              <p>
+                مجموعة متكاملة من أجهزة الضغط والسحب
+                والكابلات متعددة الزوايا.
+              </p>
+            </div>
+
+          </article>
+
+
+          <article class="card media-card">
+
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ79LDNnhpYgxvUKTeAjNcu4VAXU5PLfwe1-1Gc2_Pz9Q&s=10"
+              alt="الأوزان الحرة">
+
+            <div class="media-body">
+              <h3>منطقة الأوزان الحرة</h3>
+              <p>
+                دمبلز وبارات أولمبية عالية الجودة
+                مع أرضيات مطاطية ممتصة للصدمات.
+              </p>
+            </div>
+
+          </article>
+
+        </div>
+      </div>
+
+
+      <!-- قسم المدربين -->
+      <div class="alt-bg section-block">
+
+        <div class="container">
+
+          <h2 class="section-title">فريق المدربين والمساعدين</h2>
+
+          <p class="section-subtitle">
+            نفخر بفريقنا المتميز الذي يجمع بين الخبرة العلمية
+            والروح التشجيعية لمرافقتك في كل خطوة.
+          </p>
+
+          <div class="grid-3">
+
+            <article class="card">
+              <h3>كابتن زيد خالد</h3>
+              <p class="role">مدرب بناء أجسام وتغذية</p>
+              <p>
+                خبير في تصميم جداول الضخامة العضلية
+                ومتابعة الأداء الفني.
+              </p>
+            </article>
+
+            <article class="card">
+              <h3>كابتن فادي</h3>
+              <p class="role">مدرب لياقة وكارديو</p>
+              <p>
+                متخصص في برامج حرق الدهون ورفع المرونة
+                بأسلوب تحفيزي مستمر.
+              </p>
+            </article>
+
+            <article class="card">
+              <h3>كابتن علي خالد</h3>
+              <p class="role">مساعد تدريب وتأهيل حركي</p>
+              <p>
+                يشرف على الأداء الصحيح للتمارين
+                ويقدم الدعم لجميع المشتركين.
+              </p>
+            </article>
+
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- صفحة عن النادي -->
+    <section id="about" class="page-section">
+
+      <div class="container section-block">
+
+        <h2 class="section-title">عن نادي Nitro.GYM</h2>
+
+        <div class="about-grid">
+
+          <img
+            src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=1000"
+            alt="مساحة التدريب في النادي"
+            class="about-img">
+
+          <div class="about-text">
+
+            <h3>رسالتنا ورؤيتنا</h3>
+
+            <p>
+              تأسس Nitro.GYM ليكون أكثر من مجرد صالة رياضية؛
+              بل مجتمع متكامل يهدف إلى رفع الوعي الصحي
+              وتوفير بيئة احترافية تساعد كل مشترك على الوصول
+              إلى أفضل نسخة من نفسه.
+            </p>
+
+            <ul class="feature-list">
+              <li>أجهزة عالمية تخضع لصيانة وتعقيم يومي.</li>
+              <li>مساعدون متواجدون باستمرار لتصحيح الأداء.</li>
+              <li>مواعيد مرنة تناسب الطلبة والموظفين.</li>
+            </ul>
+
+          </div>
+        </div>
+
+
+        <h3 class="subsection-title">أوقات العمل والخدمات</h3>
+
+        <div class="table-wrapper">
+
+          <table class="info-table">
+
+            <thead>
+              <tr>
+                <th>الأيام</th>
+                <th>أوقات العمل</th>
+                <th>الخدمات المتاحة</th>
+              </tr>
+            </thead>
+
+            <tbody>
+
+              <tr>
+                <td>السبت - الخميس</td>
+                <td>8:00 صباحاً - 11:00 مساءً</td>
+                <td>صالة الحديد، الكارديو، المساعدة الفورية</td>
+              </tr>
+
+              <tr>
+                <td>الجمعة</td>
+                <td>2:00 ظهراً - 10:00 مساءً</td>
+                <td>تدريب حر ومتابعة خطط التمرين</td>
+              </tr>
+
+              <tr>
+                <td>يومياً</td>
+                <td>حسب الموعد</td>
+                <td>استشارات التغذية والتدريب الشخصي VIP</td>
+              </tr>
+
+            </tbody>
+
+          </table>
+
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- صفحة التواصل -->
+    <section id="contact" class="page-section">
+
+      <div class="container section-block">
+
+        <h2 class="section-title">تواصل معنا</h2>
+
+        <div class="contact-grid">
+
+          <form id="contactForm" class="card contact-form" novalidate>
+
+            <div class="form-group">
+              <label for="name">الاسم الكامل</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="أدخل اسمك الكامل"
+                required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">البريد الإلكتروني</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="example@mail.com"
+                required>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">الموضوع</label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="مثال: الاشتراك في باقة المحترفين"
+                required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">الرسالة</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="اكتب رسالتك هنا..."
+                required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+              إرسال الرسالة
+            </button>
+
+            <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+
+          </form>
+
+
+          <aside class="card contact-info">
+
+            <h3>معلومات التواصل</h3>
+
+            <p><strong>العنوان:</strong> الحلة، الشارع الرئيسي، قرب المجمع الرياضي</p>
+
+            <p><strong>الهاتف:</strong> 0780-000-0000</p>
+
+            <p><strong>البريد الإلكتروني:</strong> info@nitrogym.iq</p>
+
+            <p><strong>أوقات الاستقبال:</strong> يومياً من 8:00 صباحاً حتى 11:00 مساءً</p>
+
+          </aside>
+
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- الفوتر -->
+  <footer class="site-footer">
+
+    <div class="container">
+
+      <p>
+        جميع الحقوق محفوظة &copy; 2026 نادي
+        <strong>Nitro.GYM</strong> الرياضي
+      </p>
+
+    </div>
+
+  </footer>
+
+
+  <!-- ربط ملف JavaScript -->
+  <script src="joj.js"></script>
+
+</body>
+</html>

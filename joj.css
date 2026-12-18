@@ -1,0 +1,607 @@
+
+/* 1. الألوان والإعدادات العامة */
+
+:root {
+  --black: #090B0E;
+  --dark: #11151A;
+  --card: #171B20;
+  --gold: #D6B36A;
+  --gold-light: #F0D99E;
+  --white: #F5F1E8;
+  --gray: #A6A6A6;
+  --border: rgba(214, 179, 106, 0.2);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  background: var(--black);
+  color: var(--white);
+  line-height: 1.8;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+
+/* 2. الهيدر والقائمة */
+
+.site-header {
+  background: rgba(9, 11, 14, 0.96);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(12px);
+}
+
+.header-inner {
+  min-height: 75px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  color: var(--white);
+}
+
+.logo span {
+  color: var(--gold);
+}
+
+.main-nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-link {
+  color: var(--gray);
+  transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--gold);
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  color: var(--gold);
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+
+/* 3. الصفحات */
+
+.page-section {
+  display: none;
+}
+
+.page-section.active {
+  display: block;
+}
+
+
+/* 4. الواجهة الرئيسية */
+.hero {
+    background-image: url("https://images.squarespace-cdn.com/content/v1/6228dc6044e5b8221a10ec4a/45590fb0-0f03-4673-aa55-1ecc72a8d23d/tempImageL4EJZe.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-overlay {
+  min-height: 570px;
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  text-align: center;
+  max-width: 850px;
+}
+
+.hero h1 {
+  font-size: 43px;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero p {
+  color: #D0D0D0;
+  font-size: 17px;
+  margin-bottom: 30px;
+}
+
+
+/* 5. الأزرار */
+
+.btn {
+  display: inline-block;
+  padding: 11px 27px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  border: 1px solid var(--gold);
+}
+
+.btn-primary {
+  background: var(--gold);
+  color: #111;
+}
+
+.btn-primary:hover {
+  background: var(--gold-light);
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  color: var(--gold);
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background: var(--gold);
+  color: #111;
+}
+
+
+/* 6. الأقسام والعناوين */
+
+.section-block {
+  padding-top: 65px;
+  padding-bottom: 65px;
+}
+
+.alt-bg {
+  background: var(--dark);
+}
+
+.section-title {
+  color: var(--gold);
+  font-size: 29px;
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 65px;
+  height: 3px;
+  background: var(--gold);
+  margin: 12px auto 0;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: var(--gray);
+  margin: -20px 0 30px;
+}
+
+
+/* 7. البطاقات */
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 23px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 25px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.card h3 {
+  color: var(--gold-light);
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: var(--gray);
+}
+
+
+/* 8. الاشتراكات */
+
+.price-card {
+  text-align: center;
+  position: relative;
+}
+
+.price {
+  color: var(--gold);
+  font-size: 27px;
+  font-weight: bold;
+  margin: 18px 0;
+}
+
+.price span {
+  font-size: 13px;
+  color: var(--gray);
+}
+
+.feature-list {
+  list-style: none;
+  text-align: right;
+  margin: 20px 0;
+}
+
+.feature-list li {
+  color: var(--gray);
+  padding: 7px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+.feature-list li::before {
+  content: "✓ ";
+  color: var(--gold);
+  font-weight: bold;
+}
+
+.featured {
+  border: 2px solid var(--gold);
+  transform: scale(1.03);
+}
+
+.badge {
+  display: inline-block;
+  background: var(--gold);
+  color: #111;
+  padding: 4px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+
+/* 9. صور الأجهزة */
+
+.media-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.media-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  transition: 0.4s;
+}
+
+.media-card:hover img {
+  transform: scale(1.05);
+}
+
+.media-body {
+  padding: 20px;
+}
+
+
+/* 10. المدربون */
+
+.role {
+  color: var(--gold) !important;
+  margin-bottom: 12px;
+}
+
+
+/* 11. صفحة عن النادي */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: center;
+}
+
+.about-img {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.about-text h3 {
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+.about-text p {
+  color: var(--gray);
+}
+
+.subsection-title {
+  color: var(--gold);
+  margin: 40px 0 20px;
+}
+
+
+/* 12. جدول أوقات العمل */
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.info-table th {
+  background: var(--gold);
+  color: #111;
+  padding: 15px;
+}
+
+.info-table td {
+  padding: 14px;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+  color: var(--gray);
+}
+
+.info-table tr:hover td {
+  background: #20252B;
+  color: var(--white);
+}
+
+
+/* 13. صفحة التواصل */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.contact-form,
+.contact-info {
+  background: var(--card);
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  color: var(--gold-light);
+  margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  background: var(--black);
+  border: 1px solid #353B43;
+  border-radius: 5px;
+  color: var(--white);
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 2px rgba(214,179,106,0.12);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #777;
+}
+
+.contact-info h3 {
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+.contact-info p {
+  margin-bottom: 12px;
+  overflow-wrap: anywhere;
+}
+
+.contact-info strong {
+  color: var(--gold-light);
+}
+
+.form-feedback {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.form-feedback.success {
+  color: #63D69A;
+}
+
+.form-feedback.error {
+  color: #FF7777;
+}
+
+
+/* 14. الفوتر */
+
+.site-footer {
+  background: #050608;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  padding: 22px;
+  color: var(--gray);
+}
+
+.site-footer strong {
+  color: var(--gold);
+}
+
+
+/* 15. تأثير تحديد النص */
+
+::selection {
+  background: var(--gold);
+  color: #111;
+}
+
+
+/* 16. إمكانية الوصول */
+
+:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 3px;
+}
+
+
+/* 17. الشاشات المتوسطة */
+
+@media (max-width: 900px) {
+
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .featured {
+    transform: none;
+  }
+
+  .hero h1 {
+    font-size: 35px;
+  }
+
+}
+
+
+/* 18. الهواتف */
+
+@media (max-width: 650px) {
+
+  .container {
+    width: 92%;
+  }
+
+  .header-inner {
+    min-height: 65px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 65px;
+    right: 0;
+    width: 100%;
+    background: var(--dark);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .main-nav.open {
+    display: block;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .main-nav li {
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-link {
+    display: block;
+    padding: 12px 25px;
+  }
+
+  .hero,
+  .hero-overlay {
+    min-height: 480px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .grid-3,
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-block {
+    padding-top: 45px;
+    padding-bottom: 45px;
+  }
+
+  .section-title {
+    font-size: 24px;
+  }
+
+  .price {
+    font-size: 24px;
+  }
+
+  .media-card img {
+    height: 200px;
+  }
+
+}
